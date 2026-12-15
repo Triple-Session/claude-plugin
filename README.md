@@ -7,7 +7,6 @@ Triple Session evaluates sales and customer meetings against your scorecards and
 ## What you can ask
 
 - "What objections came up in last week's discovery meetings, and how were they handled?"
-- "How is the team doing on the Discovery scorecard this month, and who needs help?"
 - "Prepare me for my next meeting on the Acme deal."
 - "Find the moment where the customer asked about pricing and quote it."
 - "Which Academy courses would help with objection handling?"
@@ -19,7 +18,7 @@ Triple Session evaluates sales and customer meetings against your scorecards and
 
 ## What the plugin does
 
-The plugin adds one remote MCP server, `https://app.triplesession.com/api/mcp`, and nothing else. It runs no local commands, hooks or scripts.
+The plugin adds one remote MCP server, `https://app.triplesession.com/api/mcp/directory`, and nothing else. It runs no local commands, hooks or scripts.
 
 - **Read-only.** Every tool reads data; none creates, changes or deletes anything.
 - **Same access as the app.** Claude sees only what you can open in Triple Session. Admins see the company, managers see their managed teams, members see their own meetings and those their workspace shares. Private meetings stay visible only to their owner and the people they were shared with.
@@ -32,12 +31,12 @@ The plugin adds one remote MCP server, `https://app.triplesession.com/api/mcp`, 
 | --- | --- |
 | Meetings | `search_calls`, `list_calls`, `get_call`, `get_call_transcript`, `search_transcript_segments`, `search_conversations`, `search_keyword_totals`, `get_call_deal_insights` |
 | Roleplays | `search_roleplay_calls`, `search_roleplay_conversations`, `list_roleplay_personas` |
-| Scorecards and coaching | `list_scorecards`, `get_scorecard_rubric`, `get_rep_scorecard`, `get_my_profile`, `team_members`, `list_managed_workspaces`, `list_managed_team_members`, `get_managed_rep_overview`, `get_managed_rep_scorecard` |
+| Scorecards and coaching | `list_scorecards`, `get_scorecard_rubric`, `get_my_profile`, `team_members`, `list_managed_workspaces` |
 | CRM deals | `list_deals`, `list_my_deals`, `get_deal`, `get_deal_properties`, `list_deal_meetings`, `list_deal_emails`, `list_deal_notes`, `list_my_recent_crm_emails` |
-| Training | `search_academy_content`, `list_my_training_tracks` |
+| Training | `search_academy_content` |
 | Account | `get_my_permissions` |
 
-Manager tools are available to admins and managers only.
+`team_members` and `list_managed_workspaces` are available to admins and managers only.
 
 ## Links
 
