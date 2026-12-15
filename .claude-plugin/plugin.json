@@ -1,7 +1,7 @@
 {
   "name": "triple-session",
   "displayName": "Triple Session",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Ask Claude about your team's meetings, scorecards, coaching and CRM deals in Triple Session, with read-only access that follows each person's permissions.",
   "author": {
     "name": "Triple Session",
