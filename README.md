@@ -1,6 +1,6 @@
 # Triple Session for Claude
 
-![Triple Session](assets/icon.png)
+![Triple Session](.claude-plugin/icon.png)
 
 Triple Session evaluates sales and customer meetings against your scorecards and turns them into coaching. This plugin connects Claude to your Triple Session account so you can ask about meetings, scores, roleplays, training and CRM deals in plain language.
 
