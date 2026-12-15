@@ -25,6 +25,10 @@ The plugin adds one remote MCP server, `https://app.triplesession.com/api/mcp/di
 - **Sign-in with OAuth 2.1.** You approve the connection on a Triple Session page. Tokens carry only the scopes your role allows.
 - **Data sent.** The plugin sends tool requests, such as search text and record IDs, only to Triple Session. Triple Session logs each tool call for security and support and keeps that log for 90 days.
 
+## How people in recorded meetings are told
+
+Triple Session's recorder joins live Zoom, Google Meet and Microsoft Teams meetings as a visible participant named "[Company name]'s Notetaker", and the meeting platform shows its own recording notice to everyone in the call. Phone calls from dialers and uploaded files are recorded by the customer's own systems; Triple Session only receives the recording. Customers agree in Triple Session's terms to tell the people they record and to get their consent where the law requires it.
+
 ## Tools
 
 | Area | Tools |
