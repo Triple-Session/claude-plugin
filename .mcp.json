@@ -2,7 +2,7 @@
   "mcpServers": {
     "triple-session": {
       "type": "http",
-      "url": "https://app.triplesession.com/api/mcp"
+      "url": "https://app.triplesession.com/api/mcp/directory"
     }
   }
 }
