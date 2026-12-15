@@ -1,0 +1,20 @@
+{
+  "name": "triple-session",
+  "displayName": "Triple Session",
+  "version": "1.0.0",
+  "description": "Ask Claude about your team's meetings, scorecards, coaching and CRM deals in Triple Session, with read-only access that follows each person's permissions.",
+  "author": {
+    "name": "Triple Session",
+    "email": "support@triplesession.com",
+    "url": "https://www.triplesession.com"
+  },
+  "homepage": "https://www.triplesession.com",
+  "repository": "https://github.com/Triple-Session/claude-plugin",
+  "license": "MIT",
+  "keywords": ["sales", "coaching", "conversation-intelligence", "meetings", "scorecards", "crm", "roleplay"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.triplesession.com/mcp-server",
+  "supportUrl": "https://docs.triplesession.com/getting-started/contact-support",
+  "privacyPolicyUrl": "https://www.triplesession.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.triplesession.com/terms-of-service"
+}
